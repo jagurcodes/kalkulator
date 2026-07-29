@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.calculator{
+    background-color: black;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.display{
+    height: 80px;
+    background-color: #222;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: end;
+    font-size: 35px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.buttons{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button{
+    height: 60px;
+    width: 60px;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.buttons button:last-child{
+    grid-column: span 4;
+    width: 100%;
+}
